@@ -52,11 +52,11 @@ html, body {
   background-color: #af2f2f;
 }
 
-#cover-section {
+.cover-section {
   position: relative;
 }
 
-#cover-text {
+.cover-text {
   position: absolute;
   top: 50%;
   left: 50%;
@@ -100,8 +100,9 @@ html, body {
   background-color: #00759c;
 }
 
-#news-vignette {
+.secondary-section {
   margin: 10px;
+  padding: 20px;
 }
 
 .section-title {
@@ -113,6 +114,81 @@ html, body {
   text-align: center;
   padding: 50px 0;
   border-radius: 10px;
-  margin: 10px 0;
+  margin: 20px 0;
   border: 2px dashed #e5e7eb;
+}
+
+.section-subtitle {
+  text-align: center;
+  font-size: 16px;
+}
+
+#footer {
+  padding: 15px;
+  border-top: 1px solid #e5e7eb;
+}
+
+#footer-links {
+  font-size: 14px;
+  color: #97979c;
+}
+
+.footer-link {
+  text-decoration: none;
+  margin: 0 5px;
+  color: #97979c;
+}
+
+#copyright {
+  margin: 0 0 16px 0;
+}
+
+#footer-link-1 {
+  margin: 0 5px 0 0;
+}
+
+.cover-photo {
+  pointer-events: none;
+  user-select: none;
+}
+
+.body-text {
+  text-align: center;
+  font-size: 22px;
+  margin: 20px 25px;
+}
+
+#our-team {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  margin: 10px 0
+}
+
+#our-team p {
+  margin: 0 5%;
+}
+
+#our-team strong {
+  font-size: 22px;
+}
+
+#our-team-container {
+  margin: 10px 0 0 0;
+  background-color: #97979c;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 16px;
+  padding: 16px;
+}
+
+.grid-image {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 8px;
 }
