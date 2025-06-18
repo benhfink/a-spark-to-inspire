@@ -34,18 +34,18 @@ export default function About() {
                 <div className="section-title">Our Team</div>
                 <div id="our-team">
                     <p>
-                        <strong>Sammy</strong><br />
-                        Chief Executive Officer <br />
+                        <strong>Sammy</strong><br /><br/>
+                        Chief Executive Officer <br /><br />
                         Head of Fundraising
                     </p>
                     <p>
-                        <strong>Ari</strong><br />
-                        Chief Executive Officer <br />
+                        <strong>Ari</strong><br /><br />
+                        Chief Executive Officer <br /><br/>
                         Head of Outreach and Local Initiatives
                     </p>
                     <p>
-                        <strong>Ben</strong><br />
-                        Chief Operating Officer<br />
+                        <strong>Ben</strong><br /><br />
+                        Chief Operating Officer<br /><br />
                         Chief Technology Officer
                     </p>
                 </div>
