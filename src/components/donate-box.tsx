@@ -66,7 +66,7 @@ export default function DonateBox() {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
                 // @ts-ignore
-                body: JSON.stringify({ amount: getNumericalAmt() * 100, transactionFee: parseFloat(getTransactionFee()) * 100 })
+                body: JSON.stringify({ amount: getNumericalAmt() * 100, transactionFee: Math.round(parseFloat(getTransactionFee()) * 100) })
             });
 
             const { url } = await res.json();
