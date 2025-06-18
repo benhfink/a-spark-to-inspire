@@ -21,7 +21,7 @@ export default function About() {
                     height={956}
                     className="cover-photo" />
                 <div className="cover-text">
-                    What is A Spark to&nbsp;Inspire?
+                   About&nbsp;Us
                 </div>
             </div>
             <div className="secondary-section">
