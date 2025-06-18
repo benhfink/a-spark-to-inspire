@@ -33,7 +33,8 @@ export async function POST(request: NextRequest) {
             ],
             mode: 'payment',
             success_url: `${request.headers.get('origin')}/donate/thanks`,
-            cancel_url: `${request.headers.get('origin')}/donate`
+            cancel_url: `${request.headers.get('origin')}/donate`,
+            submit_type: 'donate',
         });
 
         return NextResponse.json({ url: session.url });
