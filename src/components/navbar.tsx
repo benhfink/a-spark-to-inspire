@@ -3,6 +3,7 @@ import Link from 'next/link'
 import { useState, useEffect } from 'react';
 import { HiMenu } from 'react-icons/hi';
 import MobileMenu from "@/components/mobile-menu";
+import Image from 'next/image';
 
 export default function NavBar() {
     const [windowWidth, setWindowWidth] = useState(0);
@@ -25,6 +26,7 @@ export default function NavBar() {
     return(
         <>
             <div id="navbar-container">
+                <Image src="/favicon.ico" height="41" width="41" alt="Logo" id="navbar-logo" />
                 <p id="navbar-title">A Spark to Inspire</p>
                 { windowWidth > 625 &&
                 <div id="navbar-items">

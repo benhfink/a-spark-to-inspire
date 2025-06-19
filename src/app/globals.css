@@ -13,6 +13,9 @@ html, body {
   margin: 0;
   padding: 10px 0;
   border-bottom: 1px solid #e5e7eb;
+  user-select: none;
+  -webkit-user-select: none;
+  -moz-user-select: none;
 }
 
 #navbar-title {
@@ -397,4 +400,9 @@ input[type=number] {
   border-radius: 10px;
   padding: 10px;
   transition: background-color 0.1s linear;
+}
+
+#navbar-logo {
+  pointer-events: none;
+  margin: 0 10px;
 }
