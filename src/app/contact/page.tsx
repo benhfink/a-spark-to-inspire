@@ -27,9 +27,16 @@ export default function Contact() {
             </div>
             <div className="secondary-section">
                 <div className="section-title">Send Us A Message</div>
-                <div id="email-container">
-                    <MdEmail id="email-icon" size={22} />
-                    <Link href="mailto:asparktoinspire@gmail.com" id="email-link">asparktoinspire@gmail.com</Link>
+                <div className="contact-container">
+                    <MdEmail className="social-icon" size={22} />
+                    <Link href="mailto:asparktoinspire@gmail.com" className="social-link">asparktoinspire@gmail.com</Link>
+                </div>
+            </div>
+            <div className="secondary-section">
+                <div className="section-title">Follow Us On Social Media</div>
+                <div className="contact-container">
+                    <Image src="/icons/Instagram_Glyph_Black.png" alt="Instagram" className="social-icon" height="22" width="22" />
+                    <Link href="https://www.instagram.com/asparktoinspire/" className="social-link" target="_blank">@asparktoinspire</Link>
                 </div>
             </div>
             <Footer />

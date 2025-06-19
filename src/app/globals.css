@@ -203,7 +203,7 @@ html, body {
   border-radius: 10px;
 }
 
-#email-container {
+.contact-container {
   display: flex;
   justify-content: center;
   align-items: center;
@@ -211,11 +211,11 @@ html, body {
   padding: 10px;
 }
 
-#email-icon {
+.social-icon {
   margin: 0 5px;
 }
 
-#email-link {
+.social-link {
   text-decoration: none;
   color: black;
   font-size: 22px;
