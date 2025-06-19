@@ -28,7 +28,7 @@ export default function NavBar() {
             <div id="navbar-container">
                 <Image src="/favicon.ico" height="41" width="41" alt="Logo" id="navbar-logo" />
                 <p id="navbar-title">A Spark to Inspire</p>
-                { windowWidth > 625 &&
+                { windowWidth >= 660 &&
                 <div id="navbar-items">
                     <Link href="/" className="navbar-item">Home</Link>
                     <Link href="/about" className="navbar-item">About</Link>
@@ -37,7 +37,7 @@ export default function NavBar() {
                     <Link href="/donate" id="donate-button">Donate</Link>
                 </div>
                 }
-                { windowWidth < 625 && <HiMenu id="mobile-menu" size="40" onClick={() => {m_mobileMenu(true)}} /> }
+                { windowWidth < 660 && <HiMenu id="mobile-menu" size="40" onClick={() => {m_mobileMenu(true)}} /> }
                 { mobileMenu && <div onClick={() => {m_mobileMenu(false)}}> <MobileMenu /> </div> }
             </div>
         </>
