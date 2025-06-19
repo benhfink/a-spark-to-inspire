@@ -404,5 +404,5 @@ input[type=number] {
 
 #navbar-logo {
   pointer-events: none;
-  margin: 0 10px;
+  margin-left: 10px;
 }
