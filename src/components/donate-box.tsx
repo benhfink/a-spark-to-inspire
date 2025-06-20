@@ -86,7 +86,7 @@ export default function DonateBox() {
                     <div className={getOptionClass(200)} onClick={() => {m_donationAmount(200);m_otherExpanded(false);}}>$200</div>
                     <div className={getOptionClass(-1)} onClick={() => {m_donationAmount(-1);m_otherExpanded(true);}}>Other</div>
                 </div>
-                { otherExpanded && <div id="other-amt-container">$<input type="number" id="other-amt" placeholder="Enter a value..." value={otherValue} onChange={(e) => {m_otherValue(parseInt(e.target.value));checkOther()}} /></div> }
+                { otherExpanded && <div id="other-amt-container">$<input type="number" inputMode="numeric" id="other-amt" placeholder="Enter a value..." value={otherValue} onChange={(e) => {m_otherValue(parseInt(e.target.value));checkOther()}} /></div> }
             </div>
             { donationAmount !== 0 && <p id="transaction-fee">A transaction fee of ${ !isNaN(getNumericalAmt() as number) ? parseFloat(getTransactionFee()).toLocaleString('en-US', {
                 minimumFractionDigits: 2,
