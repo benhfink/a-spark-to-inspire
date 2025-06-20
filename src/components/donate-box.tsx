@@ -88,7 +88,10 @@ export default function DonateBox() {
                 </div>
                 { otherExpanded && <div id="other-amt-container">$<input type="number" id="other-amt" placeholder="Enter a value..." value={otherValue} onChange={(e) => {m_otherValue(parseInt(e.target.value));checkOther()}} /></div> }
             </div>
-            { donationAmount !== 0 && <p id="transaction-fee">A transaction fee of ${ !isNaN(getNumericalAmt() as number) ? parseFloat(getTransactionFee()).toLocaleString() : 0 } will be added so that we receive the full amount of your intended donation.</p> }
+            { donationAmount !== 0 && <p id="transaction-fee">A transaction fee of ${ !isNaN(getNumericalAmt() as number) ? parseFloat(getTransactionFee()).toLocaleString('en-US', {
+                minimumFractionDigits: 2,
+                maximumFractionDigits: 2,
+            }) : 0 } will be added so that we receive the full amount of your intended donation.</p> }
             { donationAmount !== 0 && <button id="begin-donation" onClick={handleDonate}>Donate { getDonationAmt() }</button> }
         </>
     )
