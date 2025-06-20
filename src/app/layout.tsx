@@ -31,6 +31,7 @@ export default function RootLayout({
         className={`${dmSans.variable} ${openSans.variable} antialiased`}
       >
         {children}
+        <Analytics />
       </body>
     </html>
   );
