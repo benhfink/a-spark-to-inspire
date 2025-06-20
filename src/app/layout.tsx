@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
-import { Open_Sans, DM_Sans } from 'next/font/google'
+import { Open_Sans, DM_Sans } from 'next/font/google';
+import { Analytics } from '@vercel/analytics/next';
 
 const openSans = Open_Sans({
     subsets: ['latin'],
@@ -16,7 +17,7 @@ const dmSans = DM_Sans({
 
 export const metadata: Metadata = {
   title: "A Spark to Inspire",
-  description: "Bringing light to the lives of terminally ill child patients across NYC..",
+  description: "Bringing light to the lives of terminally ill child patients across NYC.",
 };
 
 export default function RootLayout({
