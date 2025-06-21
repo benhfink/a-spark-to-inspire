@@ -1,7 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import Stripe from 'stripe';
 
-const stripe = new Stripe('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');
+const stripe = new Stripe(process.env.STRIPE_API as string);
 
 export async function POST(request: NextRequest) {
     try {
