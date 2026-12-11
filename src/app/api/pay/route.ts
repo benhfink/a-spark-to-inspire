@@ -1,4 +1,4 @@
-import { NextRequest, NextResponse } from 'next/server';
+/* import { NextRequest, NextResponse } from 'next/server';
 import Stripe from 'stripe';
 
 const stripe = new Stripe(process.env.STRIPE_API as string);
@@ -42,4 +42,4 @@ export async function POST(request: NextRequest) {
         console.error('Stripe error:', err);
         return NextResponse.json({ error: err.message }, { status: 500 });
     }
-}
+} */
