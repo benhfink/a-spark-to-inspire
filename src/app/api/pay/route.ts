@@ -1,3 +1,9 @@
+import { NextResponse } from 'next/server';
+
+export async function POST() {
+    return NextResponse.json({ error: 'Donations are currently unavailable.' }, { status: 503 });
+}
+
 /* import { NextRequest, NextResponse } from 'next/server';
 import Stripe from 'stripe';
 
@@ -43,3 +49,4 @@ export async function POST(request: NextRequest) {
         return NextResponse.json({ error: err.message }, { status: 500 });
     }
 } */
+

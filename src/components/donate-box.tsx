@@ -61,7 +61,8 @@ export default function DonateBox() {
         return (((getNumericalAmt() + 0.3)/(1 - 0.029)) - getNumericalAmt()).toFixed(2);
     }
     async function handleDonate() {
-        // @ts-ignore
+        return;
+        /* // @ts-ignore
         const amt: number  = getNumericalAmt() + parseFloat(getTransactionFee());
         if (!isNaN(amt) && amt !== 0.31 && amt <= 999999) {
             const res = await fetch('/api/pay', {
@@ -73,7 +74,7 @@ export default function DonateBox() {
 
             const { url } = await res.json();
             window.location.href = url;
-        }
+        } */
     }
     return(
         <>
